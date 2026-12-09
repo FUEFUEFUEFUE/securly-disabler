@@ -122,7 +122,7 @@ button:disabled {
         for (let cluster of clusters) {
           for (let param of param_names) {
             let url = `https://${cluster}.securly.com/please_wait/${i}/${total}?${param}=`;
-            url += "a".repeat(42096 - url.length);
+            url += "a".repeat(4096 - url.length);
 
             if (!w) {
               w = window.open(url, "", "width=400,height=1");
